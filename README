@@ -1,0 +1,13 @@
+Car Rental Assignment
+---------------------
+Run:
+1. Install XAMPP and start Apache & MySQL
+2. Create DB: import sql/car_rental.sql into phpMyAdmin
+3. Copy folder to htdocs: C:\xampp\htdocs\car-rental
+4. Open http://localhost/car-rental/public/
+Demo accounts:
+- Agency: agency@example.com / agency123  (if you replaced SHA2 with password_hash; else register)
+- Customer: customer@example.com / cust123
+Notes:
+- PHP version >= 7.4 recommended
+- If MySQL root has a password, update config.php
